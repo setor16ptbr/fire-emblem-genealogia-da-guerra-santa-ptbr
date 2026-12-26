@@ -1,0 +1,286 @@
+================================================================================
+
+     ####  #####  #####   ###   ####        #     ###
+    #      #        #    #   #  #   #      ##    #
+     ###   ###      #    #   #  ####        #    ####
+        #  #        #    #   #  #  #        #    #   #
+    ####   #####    #     ###   #   #      ###    ###
+
+                          S E T O R   1 6
+                 traduções de jogos para o português
+
+================================================================================
+
+                FIRE EMBLEM: GENEALOGIA DA GUERRA SANTA
+                Fire Emblem: Genealogy of the Holy War
+                    tradução para o português do Brasil
+                              versão 0.9.0
+                         26 de dezembro de 2026
+
+================================================================================
+ ÍNDICE
+================================================================================
+
+  1. O jogo
+  2. Sobre esta tradução
+  3. O que você precisa
+  4. Como aplicar o patch
+  5. Notas de tradução (para puristas)
+  6. Problemas conhecidos e limitações
+  7. Detalhes técnicos
+  8. Uso de inteligência artificial
+  9. Créditos e agradecimentos
+ 10. Histórico de versões
+ 11. Aviso legal
+
+================================================================================
+ 1. O JOGO
+================================================================================
+
+  Título .......... Fire Emblem: Genealogy of the Holy War (no Japão, Fire
+                    Emblem: Seisen no Keifu, 聖戦の系譜)
+  Plataforma ...... Super Famicom / Super Nintendo
+  Produção ........ Intelligent Systems; publicado pela Nintendo (1996)
+  Gênero .......... RPG tático
+  Versão base ..... japonesa (o jogo só saiu no Japão)
+
+  Sigurd, filho do duque de Chalphy, sai para salvar uma amiga de infância e
+  acaba no meio de uma guerra entre reinos. Os casais que se formam no
+  caminho decidem quem luta na segunda metade, quando os filhos assumem.
+
+  Quem já jogou a Nova Trácia (Thracia 776) conhece uma parte da segunda
+  geração: a história de Leif se passa no meio dela.
+
+================================================================================
+ 2. SOBRE ESTA TRADUÇÃO
+================================================================================
+
+  Todo o texto do jogo está em português, 1.518 cenas e mensagens:
+
+    - prólogo, capítulos e capítulo final, com as cenas de cada castelo;
+    - conversas de casais, de pais e filhos e de irmãos;
+    - falas de batalha e de morte, epílogos e avaliação final;
+    - lojas, oficina, depósito, arena e vidente;
+    - menus, itens, armas, magias, classes, habilidades e descrições;
+    - os gráficos com texto: tela-título, frases da abertura, cronologia,
+      mapa-múndi, cartões de capítulo, painel de batalha e genealogia
+      divina.
+
+  O texto em português é novo, escrito a partir do japonês.
+
+  O PROGRAMA E PARTE DOS GRÁFICOS VÊM DO LIL' NORDION 1.01, a tradução em
+  inglês de LilinaGaming, Miacis, NMC, ThePsyShyster, Ultimage e Tchuu. São
+  deles as letras de largura variável, a ROM ampliada para 8 MB e as folhas
+  de menu que redesenhamos em português. O inglês deles também serviu para
+  comparar o sentido das falas. O Lil' Nordion, por sua vez, parte do
+  Project Naga, de BookOfHolsety e DDSTranslation. A lista completa está na
+  seção 9.
+
+================================================================================
+ 3. O QUE VOCÊ PRECISA
+================================================================================
+
+  A ROM japonesa original, sem header e sem nenhum patch:
+
+    Fire Emblem - Seisen no Keifu (Japan)
+    Arquivo .sfc, 4.194.304 bytes (4 MB)
+      CRC32 : DC0D8CF9
+      MD5   : d044f97be5fc00bd5e02c935f7e88058
+      SHA-1 : 90f0bdeaf0151899f96281258fcb30899fbd0d44
+
+  Confira o CRC32 do seu arquivo antes de aplicar (por exemplo, no site
+  https://www.romhacking.net/hash/ ou com qualquer programa de checksum). Se
+  o arquivo tiver 4.194.816 bytes, ele tem um header de 512 bytes: tire o
+  header antes.
+
+  ROM já traduzida, para o inglês ou para outro idioma, NÃO serve. Você não
+  precisa aplicar o Lil' Nordion antes: este patch já traz tudo. Se a ROM
+  estiver em .zip ou .7z, extraia o .sfc antes.
+
+================================================================================
+ 4. COMO APLICAR O PATCH
+================================================================================
+
+  Arquivo:
+  Fire Emblem - Seisen no Keifu (Japan) [PT-BR v0.9.0] (Setor 16).bps
+
+    - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
+      Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
+      em "Apply patch". O site baixa a ROM traduzida.
+    - Flips (Floating IPS), em qualquer sistema: "Apply Patch", escolha o
+      .bps, a ROM original e onde salvar a traduzida.
+
+  Depois de aplicar, a ROM traduzida deve ter:
+
+      Tamanho : 8.388.608 bytes
+      CRC32   : 3EECF065
+      SHA-1   : a803c4ccac3364d73db367fde19aa041b657a276
+
+  Abra a ROM no emulador. A tela-título deve mostrar "Genealogia da Guerra
+  Santa".
+
+  Emulador: testamos no Snes9x. A ROM tem 8 MB (formato ExHiROM), e
+  emuladores antigos ou simplificados podem não abrir.
+
+  Saves: comece um jogo novo. O uso de um save (.srm) da versão japonesa ou da
+  inglesa não foi testado. Se for tentar, guarde uma cópia antes. Estados
+  salvos do emulador, feitos em outra ROM, não servem.
+
+================================================================================
+ 5. NOTAS DE TRADUÇÃO (PARA PURISTAS)
+================================================================================
+
+  5.1 Regras gerais
+
+    - O japonês decide os fatos. O inglês do Lil' Nordion serviu para
+      comparar e, às vezes, para achar um jeito mais natural de dizer.
+    - Nomes de personagens, itens, armas, magias e classes seguem o Fire
+      Emblem Heroes, o único jogo da série com tradução oficial em português
+      do Brasil. O que não está lá segue o nome da Fire Emblem Wiki
+      (fireemblemwiki.org); sem os dois, o nome é nosso.
+    - Tudo segue o mesmo glossário das outras traduções de Fire Emblem do
+      Setor 16. Alguns nomes diferem dos usados no patch em inglês.
+
+  5.2 O título
+
+    聖戦の系譜 é "genealogia da guerra santa". Em inglês, o jogo é conhecido
+    como Genealogy of the Holy War.
+
+  5.3 Tratamento
+
+    - 様 virou Senhor, Senhora ou Senhorita. 卿 e 公子 viraram Lorde.
+    - As ordens de cavalaria ficam em alemão, como no original: Grünritter,
+      Beigeritter, Grauritter, Gelbritter, Rotritter e Weissritter.
+    - Lachesis trata Sigurd por "senhor" até se casar. Deirdre, já casada, e
+      Edain falam com ele por "você".
+
+  5.4 Segunda geração
+
+    Os substitutos, que entram quando a mãe não se casa, não repetem a fala
+    dos filhos: são mais formais e mais humildes, como no japonês.
+
+  5.5 Habilidades
+
+    Perseguição, Adepto, Carisma, Nulidade, Vantagem, Duelo, Ira, Milagre,
+    Renovação, Prodígio, Barganha, Pavês, Lua, Sol e Astro.
+
+  5.6 Siglas e menus
+
+    A tela é pequena e várias palavras precisaram de abreviação: PV (pontos
+    de vida), PRE (precisão), ATQ, DEF, NV. Ao subir de nível: FOR, MAG,
+    HAB, VEL, SOR, DEF e RES. Nomes longos também são abreviados: "Mach. de
+    ferro".
+
+  5.7 O que fica como no original
+
+    - O nome FIRE EMBLEM no logo e os créditos da equipe do jogo.
+    - Os créditos do Lil' Nordion, que aparecem na demonstração.
+
+================================================================================
+ 6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
+================================================================================
+
+  - O jogo ainda não foi jogado do começo ao fim com a tradução, nem testado
+    em um Super Nintendo de verdade. Só o começo do prólogo foi jogado;
+    o resto das cenas foi aberto uma a uma no emulador, para ver se cada
+    uma termina.
+  - A luta da arena e a tela do cajado Valquíria foram traduzidas, mas ainda
+    não foram vistas numa partida normal.
+  - Foi testada só no Snes9x. Não foi testada em flashcart nem em outros
+    emuladores.
+
+  Qualquer bug, texto cortado ou travamento, é só avisar em
+  https://github.com/setor16ptbr/fire-emblem-genealogia-da-guerra-santa-ptbr/issues
+  e contar:
+    - onde estava e o que fez antes;
+    - se puder, um print e o save (.srm) ou o estado salvo do emulador.
+
+================================================================================
+ 7. DETALHES TÉCNICOS
+================================================================================
+
+  - A ROM passa de 4 para 8 MB (ExHiROM). A ampliação e as letras de largura
+    variável são do Lil' Nordion.
+  - O texto em português ocupa cerca de 736 mil bytes, em área que estava
+    livre.
+  - Os menus são folhas de desenho com 8 x 16 pontos por letra. Elas foram
+    redesenhadas em português, com a mesma fonte.
+  - Um programa confere a largura de cada linha contra o espaço da caixa em
+    que ela aparece. As falas em batalha usam uma caixa mais estreita.
+
+================================================================================
+ 8. USO DE INTELIGÊNCIA ARTIFICIAL
+================================================================================
+
+  Esta tradução foi feita com ajuda de IA, sob direção e revisão humana. A
+  divisão de trabalho foi esta:
+
+  Claude (Anthropic)
+    - Tradução e revisão do texto com japonês e inglês lado a lado.
+    - Gráficos, ferramentas, montagem do patch e testes em emulador.
+
+  Direção e revisão humana (Epion, Setor 16)
+    - Decisões de nomes, tom e tratamento, e aprovação das correções nas
+      falas.
+
+================================================================================
+ 9. CRÉDITOS E AGRADECIMENTOS
+================================================================================
+
+  SETOR 16
+
+    Epion ............. tradução, direção do projeto e revisão
+
+  LIL' NORDION 1.01 (base do programa e de parte dos gráficos)
+
+    LilinaGaming ...... direção, tradução, gráficos e testes
+    Miacis ............ montagem, edição, inserção e gráficos
+    NMC ............... tradução, localização e testes
+    ThePsyShyster ..... tradução e localização
+    Ultimage .......... hacking e desmontagem do FE4
+    Tchuu ............. logo
+
+    https://github.com/Miacidae/Lil-Nordion-Public
+
+  PROJECT NAGA (base do Lil' Nordion)
+
+    BookOfHolsety ..... roteiro em inglês
+    DDSTranslation .... programa
+
+  FONTE
+
+    null .............. EBMain, de que parte a fonte de diálogo do Lil'
+                        Nordion
+
+  FERRAMENTAS
+
+    Snes9x e ferramentas próprias em Python
+
+  AGRADECIMENTOS
+
+    Intelligent Systems e Nintendo ............. pelo jogo
+
+================================================================================
+ 10. HISTÓRICO DE VERSÕES
+================================================================================
+
+  v0.9.0 (26/12/2026)
+    - Primeira versão. Todo o texto e os gráficos com texto em português.
+
+================================================================================
+ 11. AVISO LEGAL
+================================================================================
+
+  Esta é uma tradução de fã, sem fins lucrativos e sem relação com a
+  Nintendo ou a Intelligent Systems. Fire Emblem e todo o conteúdo do jogo
+  pertencem aos seus donos.
+
+  Este pacote contém só o patch: nenhuma ROM. Não pedimos nem distribuímos
+  ROMs. Use o patch com um cartucho que você tenha.
+
+  O patch é livre para distribuição, desde que inalterado e com este
+  LEIAME. Não venda.
+
+================================================================================
+                              Setor 16 · 2026
+================================================================================
