@@ -1,6 +1,6 @@
 # Histórico de versões
 
-## v0.9.0 (30/12/2026)
+## v0.9.0 (31/12/2026)
 
 - Primeira versão.
 - Todo o texto do jogo em português: prólogo, capítulos, conversas de casais, falas de
