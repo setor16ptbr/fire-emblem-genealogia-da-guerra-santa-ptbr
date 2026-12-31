@@ -12,7 +12,7 @@ formam no caminho decidem quem luta na segunda metade, quando os filhos assumem.
 
 **[Baixar a versão mais recente (Releases)](../../releases/latest)**
 
-> **Aviso:** O jogo ainda não foi jogado do começo ao fim com a tradução, nem testado em um Super Nintendo de verdade. Só o começo do prólogo foi jogado; o resto das cenas foi aberto uma a uma no emulador, para ver se cada uma termina. Qualquer bug, é só avisar: [abra uma issue](../../issues).
+> **Aviso:** O jogo ainda não foi zerado com a tradução. O prólogo foi jogado inteiro em um New Nintendo 3DS; as outras cenas foram abertas uma a uma no emulador, para ver se cada uma termina. Também não foi testado em um Super Nintendo de verdade. Qualquer bug, é só avisar: [abra uma issue](../../issues).
 
 O pacote traz o patch em BPS, o `LEIAME.txt` com todas as instruções e alguns
 prints. Nenhuma ROM é distribuída: você aplica o patch na sua própria ROM japonesa.
@@ -71,7 +71,7 @@ nenhum patch:
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.sfc`, 4.194.304 bytes) | `DC0D8CF9` | `90f0bdeaf0151899f96281258fcb30899fbd0d44` |
-| Traduzida v0.9.0 (8.388.608 bytes) | `6C2356F3` | `d2fbc966b9b5475e6cf51bf6108cea1084e89d86` |
+| Traduzida v1.0 (8.388.608 bytes) | `6C2356F3` | `d2fbc966b9b5475e6cf51bf6108cea1084e89d86` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. Uma ROM já traduzida, inclusive a do Lil' Nordion, **não**
@@ -124,4 +124,4 @@ Nordion 1.01**, the English translation by LilinaGaming, Miacis, NMC, ThePsyShys
 Ultimage and Tchuu, itself based on Project Naga (BookOfHolsety and DDSTranslation).
 Download the BPS patch from [Releases](../../releases/latest) and apply it to the clean,
 unheadered Japanese ROM (CRC32 `DC0D8CF9`), not to a ROM already patched. Made with AI
-assistance (Claude) under human direction and review. The game has not been played from start to finish with the patch yet, nor tested on real hardware. Only the start of the prologue has been played; every other scene was opened one by one in an emulator to check that it ends. No ROM is included.
+assistance (Claude) under human direction and review. The game has not been played from start to finish with the patch yet. The prologue was played in full on a New Nintendo 3DS; every other scene was opened one by one in an emulator to check that it ends. It has not been tested on a real Super Nintendo either. No ROM is included.

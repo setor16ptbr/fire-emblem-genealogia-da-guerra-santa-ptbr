@@ -14,7 +14,7 @@
                 FIRE EMBLEM: GENEALOGIA DA GUERRA SANTA
                 Fire Emblem: Genealogy of the Holy War
                     tradução para o português do Brasil
-                              versão 0.9.0
+                              versão 1.0
                          31 de dezembro de 2026
 
 ================================================================================
@@ -102,7 +102,7 @@
 ================================================================================
 
   Arquivo:
-  Fire Emblem - Seisen no Keifu (Japan) [PT-BR v0.9.0] (Setor 16).bps
+  Fire Emblem - Seisen no Keifu (Japan) [PT-BR v1.0] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -119,8 +119,9 @@
   Abra a ROM no emulador. A tela-título deve mostrar "Genealogia da Guerra
   Santa".
 
-  Emulador: testamos no Snes9x. A ROM tem 8 MB (formato ExHiROM), e
-  emuladores antigos ou simplificados podem não abrir.
+  Emulador: testamos no Snes9x, no computador e no New Nintendo 3DS. A ROM
+  tem 8 MB (formato ExHiROM), e emuladores antigos ou simplificados podem
+  não abrir.
 
   Saves: comece um jogo novo. O uso de um save (.srm) da versão japonesa ou da
   inglesa não foi testado. Se for tentar, guarde uma cópia antes. Estados
@@ -180,14 +181,15 @@
  6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
 ================================================================================
 
-  - O jogo ainda não foi jogado do começo ao fim com a tradução, nem testado
-    em um Super Nintendo de verdade. Só o começo do prólogo foi jogado;
-    o resto das cenas foi aberto uma a uma no emulador, para ver se cada
-    uma termina.
+  - O jogo ainda não foi zerado com a tradução. O prólogo foi jogado inteiro
+    em um New Nintendo 3DS; as outras cenas foram abertas uma a uma no
+    emulador, para ver se cada uma termina. Também não foi testado em um
+    Super Nintendo de verdade.
   - A luta da arena e a tela do cajado Valquíria foram traduzidas, mas ainda
     não foram vistas numa partida normal.
-  - Foi testada só no Snes9x. Não foi testada em flashcart nem em outros
-    emuladores.
+  - Foi testada no Snes9x, no computador e no New Nintendo 3DS. Não foi
+    testada em flashcart nem em outros emuladores.
+  - Em Opções, Som, a terceira linha aparece como "2-Não"; devia ser 3.
 
   Qualquer bug, texto cortado ou travamento, é só avisar em
   https://github.com/setor16ptbr/fire-emblem-genealogia-da-guerra-santa-ptbr/issues
@@ -202,7 +204,8 @@
   - A ROM passa de 4 para 8 MB (ExHiROM). A ampliação e as letras de largura
     variável são do Lil' Nordion.
   - O texto em português ocupa cerca de 736 mil bytes, em área que estava
-    livre.
+    livre. O patch também carrega falas em inglês do Lil' Nordion que o
+    jogo não usa mais.
   - Os menus são folhas de desenho com 8 x 16 pontos por letra. Elas foram
     redesenhadas em português, com a mesma fonte.
   - Um programa confere a largura de cada linha contra o espaço da caixa em
@@ -264,8 +267,9 @@
  10. HISTÓRICO DE VERSÕES
 ================================================================================
 
-  v0.9.0 (31/12/2026)
-    - Primeira versão. Todo o texto e os gráficos com texto em português.
+  v1.0 (31/12/2026)
+    - Primeira versão pública. Todo o texto e os gráficos com texto em
+      português.
 
 ================================================================================
  11. AVISO LEGAL

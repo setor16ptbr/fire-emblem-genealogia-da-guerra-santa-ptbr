@@ -1,8 +1,8 @@
 # Histórico de versões
 
-## v0.9.0 (31/12/2026)
+## v1.0 (31/12/2026)
 
-- Primeira versão.
+- Primeira versão pública.
 - Todo o texto do jogo em português: prólogo, capítulos, conversas de casais, falas de
   batalha e de morte, epílogos, lojas, vidente, menus, itens, classes, habilidades e
   descrições.
