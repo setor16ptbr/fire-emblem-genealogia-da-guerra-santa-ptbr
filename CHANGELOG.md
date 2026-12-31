@@ -9,3 +9,6 @@
 - Texto traduzido do japonês, com falas próprias para os filhos e para os substitutos.
 - Gráficos com texto traduzidos, da tela-título à avaliação final.
 - Programa e parte dos gráficos do Lil' Nordion 1.01.
+- Arquivo trocado no mesmo dia do lançamento: na segunda metade do jogo, algumas
+  falas com o nome de um dos filhos saíam da caixa de texto. Quem baixou antes deve aplicar
+  o patch novo; a ROM certa tem CRC32 2D0985DC.
