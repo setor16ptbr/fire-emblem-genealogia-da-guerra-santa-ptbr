@@ -113,8 +113,8 @@
   Depois de aplicar, a ROM traduzida deve ter:
 
       Tamanho : 8.388.608 bytes
-      CRC32   : 17BACF35
-      SHA-1   : d1d21efbd87c91fd51a99b40b98412cb4b687340
+      CRC32   : BD6FF2FE
+      SHA-1   : 03f0703f143bb64feb02dabbf73a63ca64a968e4
 
   Abra a ROM no emulador. A tela-título deve mostrar "Genealogia da Guerra
   Santa".
