@@ -71,7 +71,7 @@ nenhum patch:
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.sfc`, 4.194.304 bytes) | `DC0D8CF9` | `90f0bdeaf0151899f96281258fcb30899fbd0d44` |
-| Traduzida v1.0 (8.388.608 bytes) | `69CB1D1B` | `75d1bc6f27a5cfb7a9e480172766f437a7d5b6bd` |
+| Traduzida v1.0 (8.388.608 bytes) | `B2673814` | `17c64582eacc6ccfe0ed71e2fb8ed9e953433a57` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. Uma ROM já traduzida, inclusive a do Lil' Nordion, **não**

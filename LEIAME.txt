@@ -113,8 +113,8 @@
   Depois de aplicar, a ROM traduzida deve ter:
 
       Tamanho : 8.388.608 bytes
-      CRC32   : 69CB1D1B
-      SHA-1   : 75d1bc6f27a5cfb7a9e480172766f437a7d5b6bd
+      CRC32   : B2673814
+      SHA-1   : 17c64582eacc6ccfe0ed71e2fb8ed9e953433a57
 
   Abra a ROM no emulador. A tela-título deve mostrar "Genealogia da Guerra
   Santa".
@@ -270,9 +270,10 @@
   v1.0 (31/12/2026)
     - Primeira versão pública. Todo o texto e os gráficos com texto em
       português.
-    - Arquivo trocado duas vezes no mesmo dia. O jogo podia travar na
+    - Arquivo trocado três vezes no mesmo dia. O jogo podia travar na
       conversa entre um casal dentro do castelo, e algumas falas com o
-      nome de um dos filhos saíam da caixa de texto.
+      nome de um dos filhos saíam da caixa de texto. A revisão final
+      corrigiu 73 falas.
 
 ================================================================================
  11. AVISO LEGAL
